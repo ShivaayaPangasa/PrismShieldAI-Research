@@ -1,0 +1,71 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and generated media
+**/FakeAVCeleb*/
+data/
+raw_videos/
+videos/
+processed_faces/
+processed_audio/
+processed_dataset/
+processed_frames/
+evaluation/video_pipeline/
+*.wav
+*.mp3
+*.aac
+*.flac
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Checkpoints
+weights/
+weights_buggy_run/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Results and temporary files
+runs/
+results/
+results_buggy_run/
+research_paper/results/
+research_paper/results_buggy_run/
+**/*predictions*.csv
+**/*.npz
+**/*.npy
+**/failure_gallery/
+*.tmp
+*.bak
+*.log
+
+# Build
+build/
+dist/
+node_modules/
