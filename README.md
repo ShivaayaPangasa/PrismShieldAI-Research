@@ -82,7 +82,7 @@ Run the interface with:
 
     streamlit run app/app.py
 
-Without the configured checkpoint, the interface may launch but prediction functionality will not be available.
+The default checkpoint is weights/fusion_best_identity_disjoint_v1.pth, as configured in configs/settings.py. The Streamlit entry point initializes the inference engine during startup. If this checkpoint is absent, startup raises FileNotFoundError and the interface does not launch. Model weights are intentionally excluded from this repository.
 
 ## Training and evaluation
 
@@ -108,3 +108,4 @@ These scripts require the appropriate local dataset and, where applicable, train
 Raw datasets, processed media, model checkpoints, prediction exports and failure-gallery images are intentionally excluded. Their use remains subject to applicable dataset and model terms.
 
 This repository provides source code for research inspection and reproducibility. Results should be interpreted within the stated evaluation protocol.
+
